@@ -1229,6 +1229,30 @@ Button:disabled > .xorin-action-icon {
     padding-bottom: 0;
 }
 
+/* Feedback row 83: drag the box's top edge to let it grow taller. */
+.chat-input-resize-handle {
+    position: absolute;
+    top: -5px;
+    left: 24px;
+    right: 24px;
+    height: 10px;
+    align-items: center;
+    justify-content: center;
+    cursor: resize-vertical;
+}
+
+.chat-input-resize-grip {
+    width: 36px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.chat-input-resize-handle:hover .chat-input-resize-grip,
+.chat-input-resize-handle--active .chat-input-resize-grip {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
 .input-shell--focused {
     background-color: #303030;
     border-color: rgba(77, 136, 221, 0.55);
