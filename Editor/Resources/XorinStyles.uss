@@ -2007,7 +2007,8 @@ Button:disabled > .xorin-action-icon {
     flex-wrap: wrap;
     flex-grow: 1;
     flex-shrink: 1;
-    align-items: baseline;
+    /* UI Toolkit has no 'baseline' (import warning, 2026-12). */
+    align-items: flex-start;
 }
 
 .request-parts-mark {
