@@ -1230,14 +1230,15 @@ Button:disabled > .xorin-action-icon {
 }
 
 /* Feedback row 83: drag the box's top edge to let it grow taller. */
+/* On the border and above it, 1 px into the box: clicks in the box reach the text. */
 .chat-input-resize-handle {
     position: absolute;
-    top: -5px;
+    top: -8px;
     left: 24px;
     right: 24px;
-    height: 10px;
+    height: 9px;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     cursor: resize-vertical;
 }
 
